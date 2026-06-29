@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="asset_type" table="x_1799858_ai_work_hardware_asset">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>924c377c5cf445c8b111619adc60e342</sys_id>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <element>asset_type</element>
+      <label>Laptop</label>
+      <value>laptop</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>4078de22aac14a1ba5802f5ceafbd49b</sys_id>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <element>asset_type</element>
+      <label>Desktop</label>
+      <value>desktop</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>6a2cdbd2b69d4e4699901c415e0f3dd7</sys_id>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <element>asset_type</element>
+      <label>Server</label>
+      <value>server</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>85afd018b551445c9d99fba2be2c6084</sys_id>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <element>asset_type</element>
+      <label>Network Equipment</label>
+      <value>network</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>c187d8ae41574f079e4ef50d03185643</sys_id>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <element>asset_type</element>
+      <label>Mobile Device</label>
+      <value>mobile</value>
+      <sequence>4</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>0a6ad12b6dc041c29a305cc9b420c95e</sys_id>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <element>asset_type</element>
+      <label>Peripheral</label>
+      <value>peripheral</value>
+      <sequence>5</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>195c7bd770df4253bcdb3e845293b3b1</sys_id>
+      <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <element>asset_type</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

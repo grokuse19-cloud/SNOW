@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="General" section_id="fd44736a29384d3abfc7f7643dc8a946" sys_domain="global" table="x_1799858_ai_work_hardware_asset" view="Default view">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>0</position>
+      <sys_id>17a204e7d56f42cf8fd95fc420b8d746</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>asset_tag</element>
+      <position>1</position>
+      <sys_id>2995e8c9effd463a9a3bd5191ff950ff</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>asset_name</element>
+      <position>2</position>
+      <sys_id>67cf7594651e40e5abb8ac68eabb35d5</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>manufacturer</element>
+      <position>3</position>
+      <sys_id>68dce87b3f8449148c85d30d3dc75e05</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>model</element>
+      <position>4</position>
+      <sys_id>cfe69a423fc64ff1acfa2a1862b95614</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>serial_number</element>
+      <position>5</position>
+      <sys_id>df15efd5367947c9bbb333799c7a4f06</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>asset_type</element>
+      <position>6</position>
+      <sys_id>f7580ffb946c49e0a2a5bac81360da2a</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>status</element>
+      <position>7</position>
+      <sys_id>6666f3d424d64beb8bae0f4e65204ee3</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>8</position>
+      <sys_id>d90d032e0dbb4d8ca2d4b45ddbfbc567</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>purchase_date</element>
+      <position>9</position>
+      <sys_id>481edba144314e86bc415d1510aae602</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>warranty_expiry</element>
+      <position>10</position>
+      <sys_id>adb83fe972164a73871adec5589b9fa6</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>cost</element>
+      <position>11</position>
+      <sys_id>1e8b32d8a4d04f58bd958db67360cf5d</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>assigned_to</element>
+      <position>12</position>
+      <sys_id>a48f4be19a9d4284a675f279ed96794e</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>location</element>
+      <position>13</position>
+      <sys_id>b814ddfcc2eb4b5b9f4bcfcf19885a90</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>vendor</element>
+      <position>14</position>
+      <sys_id>9d38dbe4812143f1960ec332eb98adfc</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>15</position>
+      <sys_id>20025de94ec041e9bfa768979976db32</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>notes</element>
+      <position>16</position>
+      <sys_id>0fdcabb3a3e847d1808c0c3b1d66e5f2</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption>General</caption>
+      <header>false</header>
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>fd44736a29384d3abfc7f7643dc8a946</sys_id>
+      <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view>Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>

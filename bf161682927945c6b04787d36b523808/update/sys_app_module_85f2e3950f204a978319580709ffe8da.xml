@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>85f2e3950f204a978319580709ffe8da</sys_id>
+    <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+    <sys_update_name>sys_app_module_85f2e3950f204a978319580709ffe8da</sys_update_name>
+    <active>true</active>
+    <application>d3067011e11c49b19d7659d69e2f1205</application>
+    <link_type>LIST</link_type>
+    <name>x_1799858_ai_work_software_license</name>
+    <order>400</order>
+    <title>Software Licenses</title>
+  </sys_app_module>
+</record_update>

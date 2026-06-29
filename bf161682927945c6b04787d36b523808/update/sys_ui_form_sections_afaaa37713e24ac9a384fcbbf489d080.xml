@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_form_sections form_id="afaaa37713e24ac9a384fcbbf489d080" sys_domain="global" table="x_1799858_ai_work_hardware_asset">
+    <sys_ui_form_section action="INSERT_OR_UPDATE">
+      <position>0</position>
+      <sys_id>bc79209b6eec487ab70c8f0d94fe40f6</sys_id>
+      <sys_ui_form display_value="x_1799858_ai_work_hardware_asset" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">afaaa37713e24ac9a384fcbbf489d080</sys_ui_form>
+      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_hardware_asset" sys_domain="global" view="Default view">fd44736a29384d3abfc7f7643dc8a946</sys_ui_section>
+    </sys_ui_form_section>
+    <sys_ui_form action="INSERT_OR_UPDATE">
+      <name>x_1799858_ai_work_hardware_asset</name>
+      <roles/>
+      <sys_id>afaaa37713e24ac9a384fcbbf489d080</sys_id>
+      <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+      <sys_user/>
+      <view>Default view</view>
+      <view_name/>
+    </sys_ui_form>
+  </sys_ui_form_sections>
+</record_update>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>e9ff50ae89654fd8a230c201f3f8734e</sys_id>
+    <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+    <sys_update_name>sys_security_acl_role_e9ff50ae89654fd8a230c201f3f8734e</sys_update_name>
+    <sys_security_acl>58c02e3631524bd8b3da399fa5bf0fc0</sys_security_acl>
+    <sys_user_role name="x_1799858_ai_work.asset_manager">14f93c8939e54eafac653cf9e5f5f0a8</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="license_type" table="x_1799858_ai_work_software_license">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>5e0ea4425ee7459388db004316e3d999</sys_id>
+      <name>x_1799858_ai_work_software_license</name>
+      <element>license_type</element>
+      <label>Perpetual</label>
+      <value>perpetual</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>c3bf6590d2584c6bbae7335aafae1e88</sys_id>
+      <name>x_1799858_ai_work_software_license</name>
+      <element>license_type</element>
+      <label>Subscription</label>
+      <value>subscription</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>a6af02c690cb4a32877fdc8a34009810</sys_id>
+      <name>x_1799858_ai_work_software_license</name>
+      <element>license_type</element>
+      <label>Trial</label>
+      <value>trial</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>a058870148a84363b4fba91d161e1a68</sys_id>
+      <name>x_1799858_ai_work_software_license</name>
+      <element>license_type</element>
+      <label>Open Source</label>
+      <value>open_source</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>8af3a819946b4f35b86e428a015372ae</sys_id>
+      <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+      <name>x_1799858_ai_work_software_license</name>
+      <element>license_type</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

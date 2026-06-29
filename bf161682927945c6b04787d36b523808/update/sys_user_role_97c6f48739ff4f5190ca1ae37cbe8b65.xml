@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>97c6f48739ff4f5190ca1ae37cbe8b65</sys_id>
+    <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+    <sys_update_name>sys_user_role_97c6f48739ff4f5190ca1ae37cbe8b65</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Read-only access to IT asset data</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_1799858_ai_work.viewer</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>viewer</suffix>
+  </sys_user_role>
+</record_update>

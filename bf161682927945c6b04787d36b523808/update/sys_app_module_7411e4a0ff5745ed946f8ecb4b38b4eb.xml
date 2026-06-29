@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>7411e4a0ff5745ed946f8ecb4b38b4eb</sys_id>
+    <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+    <sys_update_name>sys_app_module_7411e4a0ff5745ed946f8ecb4b38b4eb</sys_update_name>
+    <active>true</active>
+    <application>d3067011e11c49b19d7659d69e2f1205</application>
+    <link_type>NEW</link_type>
+    <name>x_1799858_ai_work_hardware_asset</name>
+    <order>200</order>
+    <title>Create Hardware Asset</title>
+  </sys_app_module>
+</record_update>

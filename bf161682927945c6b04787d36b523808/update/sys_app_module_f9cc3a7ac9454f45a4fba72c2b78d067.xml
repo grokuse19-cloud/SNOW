@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>f9cc3a7ac9454f45a4fba72c2b78d067</sys_id>
+    <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+    <sys_update_name>sys_app_module_f9cc3a7ac9454f45a4fba72c2b78d067</sys_update_name>
+    <active>true</active>
+    <application>d3067011e11c49b19d7659d69e2f1205</application>
+    <link_type>NEW</link_type>
+    <name>x_1799858_ai_work_vendor_contact</name>
+    <order>800</order>
+    <title>Create Vendor Contact</title>
+  </sys_app_module>
+</record_update>

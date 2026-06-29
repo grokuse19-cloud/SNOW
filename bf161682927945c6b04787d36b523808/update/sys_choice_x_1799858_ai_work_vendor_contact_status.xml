@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1799858_ai_work_vendor_contact">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>42210ef098be4cc4ba6ec3e381b3a01e</sys_id>
+      <name>x_1799858_ai_work_vendor_contact</name>
+      <element>status</element>
+      <label>Active</label>
+      <value>active</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>93f7a004d5cb4f38b91343a21ab59fdd</sys_id>
+      <name>x_1799858_ai_work_vendor_contact</name>
+      <element>status</element>
+      <label>Inactive</label>
+      <value>inactive</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>7360efafbc6c48beab4f770595bb137f</sys_id>
+      <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
+      <name>x_1799858_ai_work_vendor_contact</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>
