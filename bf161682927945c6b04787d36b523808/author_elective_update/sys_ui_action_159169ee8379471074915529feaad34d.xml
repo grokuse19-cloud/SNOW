@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="DELETE">
+        <action_name>test1111</action_name>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>test</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_icon/>
+        <form_button_v2>true</form_button_v2>
+        <form_context_menu>true</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style>primary</form_style>
+        <format_for_configurable_workspace>true</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_button_icon/>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>test1111</name>
+        <onclick/>
+        <order>1</order>
+        <script/>
+        <show_form_icon_only>false</show_form_icon_only>
+        <show_insert>true</show_insert>
+        <show_list_icon_only>false</show_list_icon_only>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 14:34:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>159169ee8379471074915529feaad34d</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>test1111</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_ui_action_159169ee8379471074915529feaad34d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 14:37:42</sys_updated_on>
+        <table>x_1799858_ai_work_eur_legal_case</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Work">bf161682927945c6b04787d36b523808</application>
+        <file_path/>
+        <instance_id>45a47c74db5efd982f082a5913961926</instance_id>
+        <instance_name>dev200148</instance_name>
+        <name>sys_ui_action_159169ee8379471074915529feaad34d</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_action"&gt;&lt;sys_ui_action action="INSERT_OR_UPDATE"&gt;&lt;action_name&gt;test1111&lt;/action_name&gt;&lt;active&gt;true&lt;/active&gt;&lt;client&gt;false&lt;/client&gt;&lt;client_script_v2&gt;&lt;![CDATA[function onClick(g_form) {
+
+}]]&gt;&lt;/client_script_v2&gt;&lt;comments/&gt;&lt;condition&gt;test&lt;/condition&gt;&lt;form_action&gt;true&lt;/form_action&gt;&lt;form_button&gt;true&lt;/form_button&gt;&lt;form_button_icon/&gt;&lt;form_button_v2&gt;true&lt;/form_button_v2&gt;&lt;form_context_menu&gt;true&lt;/form_context_menu&gt;&lt;form_link&gt;false&lt;/form_link&gt;&lt;form_menu_button_v2&gt;false&lt;/form_menu_button_v2&gt;&lt;form_style&gt;primary&lt;/form_style&gt;&lt;format_for_configurable_workspace&gt;true&lt;/format_for_configurable_workspace&gt;&lt;hint/&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;list_action&gt;false&lt;/list_action&gt;&lt;list_banner_button&gt;false&lt;/list_banner_button&gt;&lt;list_button&gt;false&lt;/list_button&gt;&lt;list_button_icon/&gt;&lt;list_choice&gt;false&lt;/list_choice&gt;&lt;list_context_menu&gt;false&lt;/list_context_menu&gt;&lt;list_link&gt;false&lt;/list_link&gt;&lt;list_save_with_form_button&gt;false&lt;/list_save_with_form_button&gt;&lt;list_style/&gt;&lt;messages/&gt;&lt;name&gt;test1111&lt;/name&gt;&lt;onclick/&gt;&lt;order&gt;1&lt;/order&gt;&lt;script/&gt;&lt;show_form_icon_only&gt;false&lt;/show_form_icon_only&gt;&lt;show_insert&gt;true&lt;/show_insert&gt;&lt;show_list_icon_only&gt;false&lt;/show_list_icon_only&gt;&lt;show_multiple_update&gt;false&lt;/show_multiple_update&gt;&lt;show_query&gt;false&lt;/show_query&gt;&lt;show_update&gt;true&lt;/show_update&gt;&lt;sys_class_name&gt;sys_ui_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-07-03 14:34:08&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;159169ee8379471074915529feaad34d&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;test1111&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AI Work" source="x_1799858_ai_work"&gt;bf161682927945c6b04787d36b523808&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Work"&gt;bf161682927945c6b04787d36b523808&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_action_159169ee8379471074915529feaad34d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-07-03 14:37:42&lt;/sys_updated_on&gt;&lt;table&gt;x_1799858_ai_work_eur_legal_case&lt;/table&gt;&lt;ui11_compatible&gt;true&lt;/ui11_compatible&gt;&lt;ui16_compatible&gt;false&lt;/ui16_compatible&gt;&lt;/sys_ui_action&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-257372643</payload_hash>
+        <record_name>test1111</record_name>
+        <reverted_from/>
+        <source>ec27c45983b5cb5074915529feaad3a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 14:37:42</sys_created_on>
+        <sys_id>6d92ad6283b9471074915529feaad38c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f2869fdad0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 14:37:42</sys_updated_on>
+        <type>UI Action</type>
+        <update_guid>2d92ad627cb947109cd8f4b21db0588b</update_guid>
+        <update_guid_history>2d92ad627cb947109cd8f4b21db0588b:-257372643,56822d6279b94710b399df187852d62b:-1416163619,d47229628cb947108383d53dd876ffaa:-1854404858,d642252267b9471088b0b2f7941790ed:1089476998,8c222d2208b94710e2ec8473844dbcde:1060743031,59c121221eb94710cdd60eea309a9b0f:-501116425</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 11:20:40</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_action">sys_ui_action</sys_db_object>
+        <sys_id>075932f9b18340ccb786d6c75600eb10</sys_id>
+        <sys_metadata>159169ee8379471074915529feaad34d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>test1111</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_parent display_value="Ai Work Eur Legal Case">4d6974a28335471074915529feaad391</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_scope_delete display_value="">98cff141abe04a13aa537d9486d7ee29</sys_scope_delete>
+        <sys_update_name>sys_ui_action_159169ee8379471074915529feaad34d</sys_update_name>
+        <sys_update_version display_value="sys_ui_action_159169ee8379471074915529feaad34d">6d92ad6283b9471074915529feaad38c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 11:20:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

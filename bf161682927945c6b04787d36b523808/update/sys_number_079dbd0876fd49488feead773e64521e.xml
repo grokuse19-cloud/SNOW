@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_1799858_ai_work_eur_legal_case">x_1799858_ai_work_eur_legal_case</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>EUR</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 11:37:50</sys_created_on>
+        <sys_id>079dbd0876fd49488feead773e64521e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EUR</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_number_079dbd0876fd49488feead773e64521e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 11:37:50</sys_updated_on>
+    </sys_number>
+</record_update>

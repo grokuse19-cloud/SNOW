@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "name": "ai-work",
+  "version": "0.0.1",
+  "description": "",
+  "license": "UNLICENSED",
+  "imports": {
+    "#now:*": "./@types/servicenow/fluent/*/index.js"
+  },
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.8.1",
+    "@servicenow/glide": "27.0.5"
+  }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1799858_ai_work/ai-work/0.0.1/package.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-29 08:51:29</sys_created_on>
+        <sys_id>435b8c98e77347c9a909152eb6f0be68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1799858_ai_work/ai-work/0.0.1/package.json</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_module_435b8c98e77347c9a909152eb6f0be68</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-29 08:51:29</sys_updated_on>
+    </sys_module>
+</record_update>

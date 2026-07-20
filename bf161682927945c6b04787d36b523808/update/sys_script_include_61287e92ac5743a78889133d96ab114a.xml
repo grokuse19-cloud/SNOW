@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1799858_ai_work.BusinessDayCutoff</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Computes a GlideDateTime cutoff N weekdays before now, for use in encoded query conditions</description>
+        <mobile_callable>false</mobile_callable>
+        <name>BusinessDayCutoff</name>
+        <sandbox_callable>true</sandbox_callable>
+        <script><![CDATA[var BusinessDayCutoff = Class.create()
+BusinessDayCutoff.prototype = {
+    initialize: function () {},
+
+    // Returns the GlideDateTime value that is exactly `days` weekdays (Mon-Fri) before now.
+    getWeekdayCutoff: function (days) {
+        var cutoff = new GlideDateTime()
+        var counted = 0
+        while (counted < days) {
+            cutoff.addDaysUTC(-1)
+            var dayOfWeek = cutoff.getDayOfWeekUTC() // 1=Monday ... 7=Sunday
+            if (dayOfWeek !== 6 && dayOfWeek !== 7) {
+                counted++
+            }
+        }
+        return cutoff.getValue()
+    },
+
+    type: 'BusinessDayCutoff',
+}
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-30 15:00:05</sys_created_on>
+        <sys_id>61287e92ac5743a78889133d96ab114a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BusinessDayCutoff</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_script_include_61287e92ac5743a78889133d96ab114a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-30 15:00:05</sys_updated_on>
+    </sys_script_include>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 11:32:14</sys_created_on>
+        <sys_id>2792ff1e3fd645529a7e79cbfb6e4d6f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>customer-service.*.</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_security_acl display_value="customer-service.*">efef499e07934a769128fc92ef316a55</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_2792ff1e3fd645529a7e79cbfb6e4d6f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 11:32:14</sys_updated_on>
+        <sys_user_role display_value="x_1799858_ai_work.case_agent" name="x_1799858_ai_work.case_agent">ce9531886bbe413489c1d4edc0c300d1</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

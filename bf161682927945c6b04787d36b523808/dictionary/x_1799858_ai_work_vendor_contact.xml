@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8d7cd033f5844554be95a976da4aab39" label="Vendor Contacts" name="x_1799858_ai_work_vendor_contact" type="collection">
+        <element choice="1" default="active" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Inactive" sequence="1" value="inactive"/>
+            </choice>
+        </element>
+        <element display="true" label="Vendor Name" mandatory="true" max_length="100" name="vendor_name" type="string"/>
+        <element label="Website" max_length="1024" name="website" type="url"/>
+        <element label="Email" max_length="255" name="email" type="email"/>
+        <element label="Notes" max_length="1000" name="notes" type="string"/>
+        <element label="Phone" max_length="40" name="phone" type="string"/>
+        <element label="Address" max_length="500" name="address" type="string"/>
+        <element label="Contract Number" max_length="100" name="contract_number" type="string"/>
+        <element label="Contact Name" max_length="100" name="contact_name" type="string"/>
+    </element>
+</database>

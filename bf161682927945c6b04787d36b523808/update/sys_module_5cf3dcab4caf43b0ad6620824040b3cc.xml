@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[// sys_id of the "EUR Legal Case Team" group created by this app
+// (src/fluent/groups/eur-legal-case-team.now.ts).
+const EUR_LEGAL_CASE_TEAM = '4be11f4f1d7b4b958e48939031ff08f5';
+export function autoAssignEurLegalCaseGroup(current) {
+    current.setValue('assignment_group', EUR_LEGAL_CASE_TEAM);
+}
+]]></content>
+        <external_source>false</external_source>
+        <path>x_1799858_ai_work/ai-work/0.0.1/src/server/business-rules/eur-legal-case-auto-assign.ts</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 14:34:02</sys_created_on>
+        <sys_id>5cf3dcab4caf43b0ad6620824040b3cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1799858_ai_work/ai-work/0.0.1/src/server/business-rules/eur-legal-case-auto-assign.ts</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_module_5cf3dcab4caf43b0ad6620824040b3cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 14:34:02</sys_updated_on>
+    </sys_module>
+</record_update>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>4</order>
+        <published_ref/>
+        <question display_value="AB InBev's role in the incident">cfe3a1da295c42c997a72650312b2a49</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 13:30:20</sys_created_on>
+        <sys_id>a798fdbaf2934e1a93c2e99158ba1051</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Not applicable</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>question_choice_a798fdbaf2934e1a93c2e99158ba1051</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 13:30:20</sys_updated_on>
+        <text>Not applicable</text>
+        <value>not_applicable</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=a798fdbaf2934e1a93c2e99158ba1051"/>
+</record_update>

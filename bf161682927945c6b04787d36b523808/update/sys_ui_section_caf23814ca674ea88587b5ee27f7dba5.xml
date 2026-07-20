@@ -1,143 +1,225 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-  <sys_ui_section caption="General" section_id="caf23814ca674ea88587b5ee27f7dba5" sys_domain="global" table="x_1799858_ai_work_software_license" view="Default view">
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.begin_split</element>
-      <position>0</position>
-      <sys_id>0775930d15b0452dac317197d0b9b6d9</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type>.begin_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>license_name</element>
-      <position>1</position>
-      <sys_id>532c3e3aeb4043a2a1d389282fb205d5</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>vendor</element>
-      <position>2</position>
-      <sys_id>78cdc34efce34b399aad09c97835e934</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>license_type</element>
-      <position>3</position>
-      <sys_id>2d4d8046769f4c13ac41a1280715fade</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>license_key</element>
-      <position>4</position>
-      <sys_id>6bc652b11e2f43c6984d0cc038c7f91a</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>total_seats</element>
-      <position>5</position>
-      <sys_id>e5df77beb68644f6a3b4fc4898628598</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.split</element>
-      <position>6</position>
-      <sys_id>536b933f6b6c4a1b8a461c4aca3358aa</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type>.split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>used_seats</element>
-      <position>7</position>
-      <sys_id>51a28c5b5f0f4cb18fe869d1ca208d60</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>purchase_date</element>
-      <position>8</position>
-      <sys_id>b9fac60dfb2a485d80e4226bd294201b</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>expiry_date</element>
-      <position>9</position>
-      <sys_id>c952fd2421284460b61d21aa5c92fe9f</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>cost</element>
-      <position>10</position>
-      <sys_id>af5e76c4f7ea4927ba2ac7d62658ef98</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>status</element>
-      <position>11</position>
-      <sys_id>0cfc054c0fe34dcabcc0476658be814a</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.end_split</element>
-      <position>12</position>
-      <sys_id>efc5f78b68d445e48da1ef5ec9ba787d</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type>.end_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>notes</element>
-      <position>13</position>
-      <sys_id>e106001f28fa4b73978d9354bb4a4c70</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_section action="INSERT_OR_UPDATE">
-      <caption>General</caption>
-      <header>false</header>
-      <name>x_1799858_ai_work_software_license</name>
-      <roles/>
-      <sys_domain>global</sys_domain>
-      <sys_id>caf23814ca674ea88587b5ee27f7dba5</sys_id>
-      <sys_scope display_value="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_scope>
-      <sys_user/>
-      <title>false</title>
-      <view_name/>
-      <view>Default view</view>
+    <sys_ui_section caption="General" section_id="caf23814ca674ea88587b5ee27f7dba5" sys_domain="global" table="x_1799858_ai_work_software_license" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>0775930d15b0452dac317197d0b9b6d9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>license_name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>532c3e3aeb4043a2a1d389282fb205d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>vendor</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>78cdc34efce34b399aad09c97835e934</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>license_type</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>2d4d8046769f4c13ac41a1280715fade</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>license_key</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>6bc652b11e2f43c6984d0cc038c7f91a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>total_seats</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>e5df77beb68644f6a3b4fc4898628598</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>536b933f6b6c4a1b8a461c4aca3358aa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>used_seats</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>51a28c5b5f0f4cb18fe869d1ca208d60</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>purchase_date</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>b9fac60dfb2a485d80e4226bd294201b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>expiry_date</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>c952fd2421284460b61d21aa5c92fe9f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cost</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>af5e76c4f7ea4927ba2ac7d62658ef98</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>0cfc054c0fe34dcabcc0476658be814a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>efc5f78b68d445e48da1ef5ec9ba787d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>notes</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_id>e106001f28fa4b73978d9354bb4a4c70</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_software_license" sys_domain="global" view="Default view">caf23814ca674ea88587b5ee27f7dba5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>General</caption>
+            <header>false</header>
+            <name>x_1799858_ai_work_software_license</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>caf23814ca674ea88587b5ee27f7dba5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1799858_ai_work_software_license</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+            <sys_update_name>sys_ui_section_caf23814ca674ea88587b5ee27f7dba5</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:04</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
     </sys_ui_section>
-  </sys_ui_section>
 </record_update>

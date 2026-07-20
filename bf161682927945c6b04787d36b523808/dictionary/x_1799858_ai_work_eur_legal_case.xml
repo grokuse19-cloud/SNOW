@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="4d6974a28335471074915529feaad391" extends="x_1799858_ai_work_case" label="EUR Legal Case" max_length="40" name="x_1799858_ai_work_eur_legal_case" type="collection">
+        <element label="Location of individuals affected" max_length="4000" name="affected_locations" reference="cmn_location" type="glide_list"/>
+        <element label="Third parties involved" max_length="4000" name="third_parties" type="string"/>
+        <element label="When was the incident first detected?" max_length="40" name="incident_detected_at" type="glide_date_time"/>
+        <element label="Country where the incident originated" max_length="32" name="incident_origin_country" reference="core_country" type="reference"/>
+        <element label="Type of data involved" max_length="60" name="data_type" type="string"/>
+        <element label="Requester" max_length="32" name="requester" reference="sys_user" type="reference"/>
+        <element label="Staff involved" max_length="4000" name="staff" type="string"/>
+        <element label="Requested for" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element label="AB InBev's role in the incident" max_length="40" name="abinbev_role" type="string"/>
+        <element label="Cause category (actor &amp; intent)" max_length="60" name="cause_category" type="string"/>
+        <element label="Country you are based in" max_length="32" name="country_based" reference="core_country" type="reference"/>
+        <element label="Does the incident involve personal data?" max_length="40" name="involves_personal_data" type="string"/>
+        <element label="Location of incident (site/office/city)" max_length="255" name="incident_location" type="string"/>
+        <element label="Raised on behalf of someone else" max_length="40" name="raised_on_behalf" type="boolean"/>
+        <element label="Primary software / platform affected" max_length="60" name="affected_platform" type="string"/>
+        <element label="When did the incident occur?" max_length="40" name="incident_occurred_at" type="glide_date_time"/>
+        <element label="Incident type" max_length="60" name="incident_type" type="string"/>
+        <element label="Root cause of the incident" max_length="4000" name="root_cause" type="string"/>
+    </element>
+</database>

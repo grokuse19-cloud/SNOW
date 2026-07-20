@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="abinbev_role" label="AB InBev's role in the incident" language="en" table="x_1799858_ai_work_eur_legal_case">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>abinbev_role</element>
+            <help/>
+            <hint/>
+            <label>AB InBev's role in the incident</label>
+            <language>en</language>
+            <name>x_1799858_ai_work_eur_legal_case</name>
+            <plural>AB InBev's role in the incidents</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-03 13:30:10</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>AB InBev's role in the incident</sys_name>
+            <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+            <sys_update_name>sys_documentation_x_1799858_ai_work_eur_legal_case_abinbev_role_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-03 13:30:10</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

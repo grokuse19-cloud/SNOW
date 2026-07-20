@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test">
+    <sys_atf_test action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <copied_from/>
+        <description>Submits the "Report a Data Protection Incident (EUR)" record producer as a Data Breach, locates the generated EUR Legal Case server-side, and opens it in the Customer Service workspace.</description>
+        <enable_parameterized_testing>false</enable_parameterized_testing>
+        <fail_on_server_error>true</fail_on_server_error>
+        <name>Regression: EUR Legal Data Breach via record producer</name>
+        <parameters/>
+        <remember/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-08 12:45:24</sys_created_on>
+        <sys_id>22f8ba07c4a74cecb813e8cb5f1c511c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Regression: EUR Legal Data Breach via record producer</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_atf_test_22f8ba07c4a74cecb813e8cb5f1c511c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-08 12:45:24</sys_updated_on>
+        <test_origin/>
+    </sys_atf_test>
+    <sys_variable_value action="delete_multiple" query="document_key=22f8ba07c4a74cecb813e8cb5f1c511c"/>
+</record_update>

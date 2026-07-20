@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Case Details" section_id="b2ef5034b18a4259a51d2744b8d7b13a" sys_domain="global" table="x_1799858_ai_work_eur_legal_case" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>de5d2255e789435cb71ad0238e9afa0e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>260988498ecc4a5f9a7b8832fc4e81d9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>1d9b71bf89a74a03a444c1a407bf9b24</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>43cb7090388c4c2488c74c95470e3f03</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assignment_group</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>a5e367e0fc144829a54d635129243326</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>c005d44490284ab88ae6a1b15d794cc6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>550a9c3256c34133811aef3ffea2ed2f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>requester</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>e09daab2a52f493bba5ffa588950627b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>requested_for</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>38e4e08b5ac24b42a3f6afd8a70d15f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>raised_on_behalf</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>0c3ae7b36f2a42a3b3f8129c4009d1be</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contact</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>430d413802374da8a38c85f341aef63a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>ecd2076d38bf4e309e5adb5800d72cd1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>6807271791cb45a1971e10c5bc336a3c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case Details" display_value="Case Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">b2ef5034b18a4259a51d2744b8d7b13a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Case Details</caption>
+            <header>false</header>
+            <name>x_1799858_ai_work_eur_legal_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-03 12:46:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b2ef5034b18a4259a51d2744b8d7b13a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1799858_ai_work_eur_legal_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+            <sys_update_name>sys_ui_section_b2ef5034b18a4259a51d2744b8d7b13a</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-03 12:46:57</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
