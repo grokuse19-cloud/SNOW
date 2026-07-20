@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Work on EUR data protection / legal cases. Granted via the EUR Legal Case Team group.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>Z50s597tdnVPci42zpqZ0XxEw2GULldTmAVamCczXoA=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1799858_ai_work.eur_legal_case</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>eur_legal_case</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 12:59:21</sys_created_on>
+        <sys_id>359c3f5a50fa45e2a589fe18b46e2c62</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1799858_ai_work.eur_legal_case</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_user_role_359c3f5a50fa45e2a589fe18b46e2c62</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 12:59:21</sys_updated_on>
+    </sys_user_role>
+</record_update>

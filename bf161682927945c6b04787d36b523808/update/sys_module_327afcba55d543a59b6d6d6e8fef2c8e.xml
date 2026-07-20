@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[export function setHighPriorityWorkNote(current, previous) {
+    current.setValue('work_notes', 'High priority incident created.');
+}
+]]></content>
+        <external_source>false</external_source>
+        <path>x_1799858_ai_work/ai-work/0.0.1/src/server/business-rules/high-priority-incident.ts</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-29 09:26:57</sys_created_on>
+        <sys_id>327afcba55d543a59b6d6d6e8fef2c8e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1799858_ai_work/ai-work/0.0.1/src/server/business-rules/high-priority-incident.ts</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_module_327afcba55d543a59b6d6d6e8fef2c8e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-29 09:26:57</sys_updated_on>
+    </sys_module>
+</record_update>

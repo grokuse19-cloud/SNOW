@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="de18b8ae83f1471074915529feaad38a" extends="task" label="Case" max_length="40" name="x_1799858_ai_work_case" type="collection">
+        <element label="Category" max_length="40" name="category" type="string"/>
+        <element label="Channel" max_length="40" name="channel" type="string"/>
+        <element label="Contact" max_length="32" name="contact" reference="sys_user" type="reference"/>
+    </element>
+</database>

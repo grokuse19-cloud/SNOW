@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="0271ccd3ea0c48378ee53910aa004d7a" sys_domain="global" table="x_1799858_ai_work_vendor_contact" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>61d33d881b654d778a32e481bab707ec</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1799858_ai_work_vendor_contact" name="x_1799858_ai_work_vendor_contact" sys_domain="global" view="Default view">0271ccd3ea0c48378ee53910aa004d7a</sys_ui_form>
+            <sys_ui_section caption="General" display_value="General" name="x_1799858_ai_work_vendor_contact" sys_domain="global" view="Default view">57b0795ccfd1428a8be3a6de424deedc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:03</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1799858_ai_work_vendor_contact</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-29 10:51:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0271ccd3ea0c48378ee53910aa004d7a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1799858_ai_work_vendor_contact</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+            <sys_update_name>sys_ui_form_sections_0271ccd3ea0c48378ee53910aa004d7a</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-29 10:51:03</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

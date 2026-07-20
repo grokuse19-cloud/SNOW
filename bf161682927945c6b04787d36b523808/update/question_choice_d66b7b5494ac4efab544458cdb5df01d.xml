@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>3</order>
+        <published_ref/>
+        <question display_value="Does the incident involve personal data?">b93b256d98294681b2cc24a957a7468e</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 13:30:20</sys_created_on>
+        <sys_id>d66b7b5494ac4efab544458cdb5df01d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Not yet known</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>question_choice_d66b7b5494ac4efab544458cdb5df01d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 13:30:20</sys_updated_on>
+        <text>Not yet known</text>
+        <value>unknown</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=d66b7b5494ac4efab544458cdb5df01d"/>
+</record_update>

@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Incident Details" section_id="27a33c55058f41ba8c83dea00e1d0912" sys_domain="global" table="x_1799858_ai_work_eur_legal_case" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>82dbf9228d084f0a9b7fb07d37865446</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>incident_type</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>19e89255be9f49a7ac27a92a43674c7f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cause_category</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>e7c71c12e3b44ee889a97b569ecad014</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>affected_platform</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>2e1a4bb4e14d466ebfc49da2fc619229</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>abinbev_role</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>33e43fdd04fd489a9a30616f89879c13</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>fe300bea7736417a804e98a5b7325554</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>data_type</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>a7cd0f8b2d294a388b601cd712e49829</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>involves_personal_data</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>9ee83d185b3a414ca46ea8ff096f8f37</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>country_based</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>34549f1ad0434e64bac7f5c3a603d6b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>incident_origin_country</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>ddf1e67b4c2f4b79b5844180cd4c46df</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>185d30fcf0fd410dbb85d8110dc5ddd2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>2292bc0ffff841e7bdc64101375f5e03</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>incident_occurred_at</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>cda43669c3664984bae6d759e77e6b56</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>a189207061954e08944930eee00344bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>incident_detected_at</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>c9a226a135684b9eb68106d0bf5a7e84</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>3837ec7aaf494dedba2e2d32aa1c68a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>incident_location</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>d093df46307f41dcaebccf33e7f0e61f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>38e1f74d35894082a99ac44240a1e638</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>root_cause</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-15 07:27:13</sys_created_on>
+            <sys_id>7f33980e65b240b2b8fe5774f29e6953</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Incident Details" display_value="Incident Details" name="x_1799858_ai_work_eur_legal_case" sys_domain="global" view="Default view">27a33c55058f41ba8c83dea00e1d0912</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-15 07:27:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Incident Details</caption>
+            <header>false</header>
+            <name>x_1799858_ai_work_eur_legal_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-03 12:46:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>27a33c55058f41ba8c83dea00e1d0912</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1799858_ai_work_eur_legal_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+            <sys_update_name>sys_ui_section_27a33c55058f41ba8c83dea00e1d0912</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-03 12:46:57</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

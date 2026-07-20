@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Customer Service Agents">b7317cc5e82f4e64b2f73efa5d12b588</applicability>
+        <list display_value="Open">93011cef6c594372beeb80cf247d207d</list>
+        <order>0</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 11:32:15</sys_created_on>
+        <sys_id>451b60c61e06409a85f9612db6c67d35</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_451b60c61e06409a85f9612db6c67d35</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 11:32:15</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

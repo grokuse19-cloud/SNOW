@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5b739a6f33744029852091672fe7364e" label="Software Licenses" name="x_1799858_ai_work_software_license" type="collection">
+        <element label="Vendor" max_length="32" name="vendor" reference="x_1799858_ai_work_vendor_contact" type="reference"/>
+        <element display="true" label="License Name" mandatory="true" max_length="200" name="license_name" type="string"/>
+        <element label="License Key" max_length="255" name="license_key" type="string"/>
+        <element choice="1" label="License Type" max_length="40" name="license_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Perpetual" sequence="0" value="perpetual"/>
+                <element inactive_on_update="false" label="Open Source" sequence="3" value="open_source"/>
+                <element inactive_on_update="false" label="Trial" sequence="2" value="trial"/>
+                <element inactive_on_update="false" label="Subscription" sequence="1" value="subscription"/>
+            </choice>
+        </element>
+        <element label="Used Seats" max_length="40" name="used_seats" type="integer"/>
+        <element label="Expiry Date" max_length="40" name="expiry_date" type="glide_date"/>
+        <element label="Cost" max_length="20" name="cost" type="decimal"/>
+        <element label="Notes" max_length="1000" name="notes" type="string"/>
+        <element choice="1" default="active" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Pending" sequence="2" value="pending"/>
+                <element inactive_on_update="false" label="Expired" sequence="1" value="expired"/>
+            </choice>
+        </element>
+        <element label="Total Seats" max_length="40" name="total_seats" type="integer"/>
+        <element label="Purchase Date" max_length="40" name="purchase_date" type="glide_date"/>
+        <index name="index">
+            <element name="vendor"/>
+        </index>
+    </element>
+</database>

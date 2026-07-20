@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Run Server Side Script</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>5</order>
+        <step_config display_value="Run Server Side Script">41de4a935332120028bc29cac2dc349a</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-08 12:45:23</sys_created_on>
+        <sys_id>1eae168777e7428fa013a11a6a0ee4ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Run Server Side Script</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_atf_step_1eae168777e7428fa013a11a6a0ee4ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-08 12:45:23</sys_updated_on>
+        <table/>
+        <test display_value="Regression: EUR Legal Data Breach via record producer">22f8ba07c4a74cecb813e8cb5f1c511c</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=1eae168777e7428fa013a11a6a0ee4ba"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>1eae168777e7428fa013a11a6a0ee4ba</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-15 07:27:03</sys_created_on>
+        <sys_id>959fa8604afe4886959e83a774559025</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-15 07:27:03</sys_updated_on>
+        <value>3.1</value>
+        <variable display_value="Jasmine version">42f2564b73031300440211d8faf6a777</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>1eae168777e7428fa013a11a6a0ee4ba</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-15 07:27:03</sys_created_on>
+        <sys_id>ada99bf5bdd94399b00aea397b487c5a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-15 07:27:03</sys_updated_on>
+        <value>(function(outputs, steps, params, stepResult) {
+
+    var gr = new GlideRecord('x_1799858_ai_work_eur_legal_case');
+    gr.addQuery('opened_by', gs.getUserID());
+    gr.addQuery('short_description', 'Data Breach');
+    gr.orderByDesc('sys_created_on');
+    gr.setLimit(1);
+    gr.query();
+
+    if (gr.next()) {
+        outputs.table = gr.getTableName();
+        outputs.record_id = gr.getUniqueValue();
+        gs.info('Data Breach regression: found case ' + gr.getValue('number') + ' (' + gr.getUniqueValue() + ')');
+    } else {
+        stepResult.setFailed('No EUR Legal Case found with short_description = Data Breach for the test user.');
+    }
+
+})(outputs, steps, params, stepResult);</value>
+        <variable display_value="Test script">989d9e235324220002c6435723dc3484</variable>
+    </sys_variable_value>
+</record_update>

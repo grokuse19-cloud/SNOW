@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[(function () {
+    function countWeekdaysElapsed(startMs, endMs) {
+        var oneDay = 24 * 60 * 60 * 1000
+        var totalCalendarDays = Math.floor((endMs - startMs) / oneDay)
+        var count = 0
+        for (var i = 1; i <= totalCalendarDays; i++) {
+            var dayOfWeek = new Date(startMs + i * oneDay).getUTCDay()
+            if (dayOfWeek !== 0 && dayOfWeek !== 6) {
+                count++
+            }
+        }
+        return count
+    }
+
+    var ASSESS = 102
+    var RCA = 103
+    var oneDayMs = 24 * 60 * 60 * 1000
+    var nowMs = new GlideDateTime().getNumericValue()
+
+    var gr = new GlideRecord('problem')
+    gr.addQuery('state', ASSESS)
+    gr.addNotNullQuery('x_1799858_ai_work_assess_entered_on')
+    gr.query()
+
+    var transitioned = 0
+
+    while (gr.next()) {
+        var assessEnteredMs = new GlideDateTime(gr.getValue('x_1799858_ai_work_assess_entered_on')).getNumericValue()
+        if (nowMs - assessEnteredMs < oneDayMs) {
+            continue
+        }
+
+        var createdMs = new GlideDateTime(gr.getValue('sys_created_on')).getNumericValue()
+        var businessDaysElapsed = countWeekdaysElapsed(createdMs, nowMs)
+
+        if (businessDaysElapsed > 2) {
+            gr.setValue('state', RCA)
+            gr.update()
+            transitioned++
+        }
+    }
+
+    gs.info('Problem RCA Auto Transition: moved ' + transitioned + ' problem(s) from Assess to RCA')
+})()
+]]></content>
+        <external_source>false</external_source>
+        <path>x_1799858_ai_work/ai-work/0.0.1/src/server/scheduled-scripts/problem-rca-auto-transition.js</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-30 14:47:25</sys_created_on>
+        <sys_id>e71fa24a3f014db4b5e2c50f1a01d3af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1799858_ai_work/ai-work/0.0.1/src/server/scheduled-scripts/problem-rca-auto-transition.js</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_module_e71fa24a3f014db4b5e2c50f1a01d3af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-30 14:47:25</sys_updated_on>
+    </sys_module>
+</record_update>

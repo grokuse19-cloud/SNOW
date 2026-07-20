@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 00:00:00</entered_time>
+        <max_drift/>
+        <name>Problem RCA Auto Transition</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as/>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month>1</run_month>
+        <run_period/>
+        <run_start>2026-07-15 07:26:23</run_start>
+        <run_time>2026-07-15 07:27:16</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth>1</run_weekinmonth>
+        <script><![CDATA[(function () {
+    function countWeekdaysElapsed(startMs, endMs) {
+        var oneDay = 24 * 60 * 60 * 1000
+        var totalCalendarDays = Math.floor((endMs - startMs) / oneDay)
+        var count = 0
+        for (var i = 1; i <= totalCalendarDays; i++) {
+            var dayOfWeek = new Date(startMs + i * oneDay).getUTCDay()
+            if (dayOfWeek !== 0 && dayOfWeek !== 6) {
+                count++
+            }
+        }
+        return count
+    }
+
+    var ASSESS = 102
+    var RCA = 103
+    var oneDayMs = 24 * 60 * 60 * 1000
+    var nowMs = new GlideDateTime().getNumericValue()
+
+    var gr = new GlideRecord('problem')
+    gr.addQuery('state', ASSESS)
+    gr.addNotNullQuery('x_1799858_ai_work_assess_entered_on')
+    gr.query()
+
+    var transitioned = 0
+
+    while (gr.next()) {
+        var assessEnteredMs = new GlideDateTime(gr.getValue('x_1799858_ai_work_assess_entered_on')).getNumericValue()
+        if (nowMs - assessEnteredMs < oneDayMs) {
+            continue
+        }
+
+        var createdMs = new GlideDateTime(gr.getValue('sys_created_on')).getNumericValue()
+        var businessDaysElapsed = countWeekdaysElapsed(createdMs, nowMs)
+
+        if (businessDaysElapsed > 2) {
+            gr.setValue('state', RCA)
+            gr.update()
+            transitioned++
+        }
+    }
+
+    gs.info('Problem RCA Auto Transition: moved ' + transitioned + ' problem(s) from Assess to RCA')
+})()
+]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-30 14:47:26</sys_created_on>
+        <sys_id>c509fa9a14f64746bbb9440c0e7b94cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Problem RCA Auto Transition</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sysauto_script_c509fa9a14f64746bbb9440c0e7b94cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-30 14:47:26</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

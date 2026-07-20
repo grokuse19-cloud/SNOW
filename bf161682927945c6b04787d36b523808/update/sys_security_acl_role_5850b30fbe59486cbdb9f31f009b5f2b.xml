@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-29 10:51:02</sys_created_on>
+        <sys_id>5850b30fbe59486cbdb9f31f009b5f2b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1799858_ai_work_vendor_contact.</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_security_acl display_value="x_1799858_ai_work_vendor_contact">1a3c82bacded4e1a92df3122d42b64b0</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_5850b30fbe59486cbdb9f31f009b5f2b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-29 10:51:02</sys_updated_on>
+        <sys_user_role display_value="x_1799858_ai_work.viewer" name="x_1799858_ai_work.viewer">97c6f48739ff4f5190ca1ae37cbe8b65</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

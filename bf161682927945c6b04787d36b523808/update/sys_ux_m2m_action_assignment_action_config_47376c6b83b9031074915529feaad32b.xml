@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_assignment_action_config">
+    <sys_ux_m2m_action_assignment_action_config action="INSERT_OR_UPDATE">
+        <action_assignment display_value="assign_to_me">5211c3eded6c44bbbf308b6d58912169</action_assignment>
+        <action_configuration display_value="EUR Legal Case workspace configuration">6f6b595c078d491292c517b944756cb6</action_configuration>
+        <sys_class_name>sys_ux_m2m_action_assignment_action_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 12:52:20</sys_created_on>
+        <sys_id>47376c6b83b9031074915529feaad32b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_ux_m2m_action_assignment_action_config_47376c6b83b9031074915529feaad32b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 12:52:20</sys_updated_on>
+    </sys_ux_m2m_action_assignment_action_config>
+</record_update>

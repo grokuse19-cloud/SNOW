@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f25ec0985a254688bcde3b2f89048729" label="Hardware Assets" name="x_1799858_ai_work_hardware_asset" type="collection">
+        <element label="Asset Tag" mandatory="true" max_length="40" name="asset_tag" type="string"/>
+        <element label="Purchase Date" max_length="40" name="purchase_date" type="glide_date"/>
+        <element label="Model" max_length="100" name="model" type="string"/>
+        <element choice="1" default="available" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Retired" sequence="2" value="retired"/>
+                <element inactive_on_update="false" label="In Use" sequence="0" value="in_use"/>
+                <element inactive_on_update="false" label="In Repair" sequence="3" value="in_repair"/>
+                <element inactive_on_update="false" label="Available" sequence="1" value="available"/>
+            </choice>
+        </element>
+        <element label="Warranty Expiry" max_length="40" name="warranty_expiry" type="glide_date"/>
+        <element label="Location" max_length="200" name="location" type="string"/>
+        <element display="true" label="Asset Name" mandatory="true" max_length="200" name="asset_name" type="string"/>
+        <element choice="1" label="Asset Type" max_length="40" name="asset_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Peripheral" sequence="5" value="peripheral"/>
+                <element inactive_on_update="false" label="Desktop" sequence="1" value="desktop"/>
+                <element inactive_on_update="false" label="Server" sequence="2" value="server"/>
+                <element inactive_on_update="false" label="Network Equipment" sequence="3" value="network"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="laptop"/>
+                <element inactive_on_update="false" label="Mobile Device" sequence="4" value="mobile"/>
+            </choice>
+        </element>
+        <element label="Vendor" max_length="32" name="vendor" reference="x_1799858_ai_work_vendor_contact" type="reference"/>
+        <element label="Notes" max_length="1000" name="notes" type="string"/>
+        <element label="Cost" max_length="20" name="cost" type="decimal"/>
+        <element label="Manufacturer" max_length="100" name="manufacturer" type="string"/>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Serial Number" max_length="100" name="serial_number" type="string"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="vendor"/>
+        </index>
+    </element>
+</database>

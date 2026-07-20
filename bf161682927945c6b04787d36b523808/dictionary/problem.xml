@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="live_feed=true" audit="true" db_object_id="68dc52f5086403100a22e9371c04a41e" defaultsort="-1" extends="task" label="Problem" max_length="40" name="problem" text_index="true" type="collection">
+        <element label="Assess Entered On" max_length="40" name="x_1799858_ai_work_assess_entered_on" type="glide_date_time"/>
+    </element>
+</database>

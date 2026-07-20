@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>view</name>
+        <page display_value="Customer Service">ef917fe4724a4937847a303ace0b9ab7</page>
+        <required_translations/>
+        <route/>
+        <suffix>view</suffix>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 11:32:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f09f3fe6ccd94771a40788a3a2d904d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>view</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_ux_page_property_f09f3fe6ccd94771a40788a3a2d904d4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 11:32:15</sys_updated_on>
+        <type>string</type>
+        <unique_name/>
+        <value>workspace-6cfdbab7e7cf40f4aafd7685dea5e611</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=f09f3fe6ccd94771a40788a3a2d904d4"/>
+</record_update>

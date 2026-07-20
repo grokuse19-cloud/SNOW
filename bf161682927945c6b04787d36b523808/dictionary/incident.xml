@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="email_client=true,hasWorkflow=true,live_feed=true,all_tables.query_hints=true" audit="true" db_object_id="f0dcd2f5086403100a22e9371c04a41d" extends="task" label="Incident" max_length="40" name="incident" text_index="true" type="collection">
+        <element label="Issue Detail" max_length="255" name="x_1799858_ai_work_issue_detail" type="string"/>
+        <element label="Is Issue" max_length="40" name="x_1799858_ai_work_is_issue" type="boolean"/>
+    </element>
+</database>

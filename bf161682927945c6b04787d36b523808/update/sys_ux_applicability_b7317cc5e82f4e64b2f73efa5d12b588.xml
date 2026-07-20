@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <api_name>x_1799858_ai_work.Customer Service Agents</api_name>
+        <description/>
+        <name>Customer Service Agents</name>
+        <role_names/>
+        <roles name="x_1799858_ai_work.case_agent">ce9531886bbe413489c1d4edc0c300d1</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-03 11:32:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b7317cc5e82f4e64b2f73efa5d12b588</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Customer Service Agents</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_ux_applicability_b7317cc5e82f4e64b2f73efa5d12b588</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-03 11:32:15</sys_updated_on>
+    </sys_ux_applicability>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_1799858_ai_work.viewer" name="x_1799858_ai_work.viewer">97c6f48739ff4f5190ca1ae37cbe8b65</contains>
+        <role display_value="x_1799858_ai_work.asset_manager" name="x_1799858_ai_work.asset_manager">14f93c8939e54eafac653cf9e5f5f0a8</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-29 10:51:05</sys_created_on>
+        <sys_id>5fef999b4b0d4799b748380dfdb9e31f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1799858_ai_work.viewer.x_1799858_ai_work.asset_manager</sys_name>
+        <sys_package display_value="AI Work" source="x_1799858_ai_work">bf161682927945c6b04787d36b523808</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Work">bf161682927945c6b04787d36b523808</sys_scope>
+        <sys_update_name>sys_user_role_contains_5fef999b4b0d4799b748380dfdb9e31f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-29 10:51:05</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>
